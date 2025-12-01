@@ -4,4 +4,42 @@
   margin: 0;
 }
 
-/* Start coding here */
+:root {
+  /* Brand palette */
+  --color-branding: #ff7f50;
+  --color-secondary: cornsilk;
+  --color-highlight: #d2691e;
+  --color-muted: #a9a9a9;
+
+  /* Margin scale */
+  --space-margin-1: 1px;
+  --space-margin-2: 5px;
+  --space-margin-3: 10px;
+  --space-margin-4: 15px;
+  --space-margin-5: 20px;
+
+  /* Padding scale mirrors margin for consistency */
+  --space-padding-1: 1px;
+  --space-padding-2: 5px;
+  --space-padding-3: 10px;
+  --space-padding-4: 15px;
+  --space-padding-5: 20px;
+
+  /* Typography sizes */
+  --font-size-sm: 12px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 30px;
+  --font-size-2xl: 50px;
+  --font-size-3xl: 100px;
+}
+
+.introduction{
+  background-color: var(--color-secondary);
+  padding: var(--space-padding-5);
+}
+
+.introduction h1{
+ color: var(--color-branding);
+ font-size: var(--font-size-3xl);
+}
